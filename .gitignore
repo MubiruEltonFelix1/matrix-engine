@@ -1,0 +1,5 @@
+# Bwat per-workspace permission allowlist
+.bwat/
+
+# Compiled Java class files
+*.class
