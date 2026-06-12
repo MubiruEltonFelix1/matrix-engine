@@ -3,3 +3,6 @@
 
 # Compiled Java class files
 *.class
+
+# Test runner output
+test_output.txt
